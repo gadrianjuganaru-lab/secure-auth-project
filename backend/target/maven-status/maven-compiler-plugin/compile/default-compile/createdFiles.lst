@@ -1,0 +1,4 @@
+com\auth\config\SecurityConfig.class
+com\auth\SecureAuthApplication.class
+SecureAuthApplication.class
+com\auth\controller\AuthController.class
